@@ -1,0 +1,68 @@
+header{
+    background: linear-gradient(
+        to left,
+        red,
+        orange 
+    );
+}
+ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+ul li{
+     list-style: none;
+    display: flex;
+    margin: 30px;
+    color: rgb(6, 73, 64);
+    font-family: "Franklin Gothic  Medium" , "Arial Narrow" , Arial , sans-serif;
+    font-size: larger;
+}
+ul li:hover{
+    color: rgb(253, 0, 0);
+    font-size: xx-large;
+    cursor: pointer;
+}
+footer{
+    background: linear-gradient(
+        to right,
+        rgb(60, 255, 0),
+        rgb(0, 204, 255) 
+    );
+}
+.imagenfondo{
+    background-image: url(pampeño.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 500px;
+    justify-content: center;
+    align-items: center;text-align: center;
+    display: flex;
+}
+.fondooscuro{
+    background: rgba(0, 0, 0, 0.6);
+    padding: 50px;
+    width: 50%;
+    border-radius: 25px;
+}
+h2{
+    color: rgb(247, 248, 248);
+    font-size: larger;
+    
+}
+.boton{
+    color: orange;
+    background-color: red;
+    padding: 15px ;
+    font-size: medium;
+    border-radius: 30px;
+
+}
+.boton:hover{
+    color: bisque;
+    transform: scale(1.2);
+    cursor: pointer;
+    font-weight: bold;
+
+}
